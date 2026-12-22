@@ -1,8 +1,8 @@
 {
- "format": 1,
- "version": 1,
+ "format": 2,
+ "version": 2,
  "date": "2026-12-22",
- "note": "First version",
+ "note": "Far view around the castle",
  "files": [
   {
    "path": "mods/AmbientSounds_FABRIC_v6.3.11_mc26.3.jar",
@@ -636,5 +636,11 @@
   }
  ],
  "removed": [],
- "settings": []
+ "settings": [],
+ "farview": {
+  "url": "https://github.com/fonneyx/winterarc/releases/download/farview-1/farview-1.zip",
+  "size": 1088336283,
+  "sha512": "20e940a4e16c00fc2227bdf9292503112d7046486e1699b03b96f26a5d9f5a25c41c9e32664884629ada7dc2f5a748675771eba1f0f86bd93c5d5b0f0cdf74fd",
+  "world": "a927d0b3ee7d6c8714fd50787756b8ad"
+ }
 }
